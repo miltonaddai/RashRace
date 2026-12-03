@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>RashRace</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  </head>
+  <body>
+    <canvas id="game"></canvas>
+
+    <div id="hud">
+      <div class="panel top-left">
+        <div id="hud-time" class="time">0:00.000</div>
+        <div id="hud-cp" class="sub">CP 0/0</div>
+        <ol id="hud-splits" class="splits"></ol>
+      </div>
+      <div class="panel top-right">
+        <div class="brand">RASH RACE</div>
+        <div id="hud-best" class="sub">Best --:--.---</div>
+        <div id="hud-ghost" class="sub"></div>
+      </div>
+      <div class="panel bottom-right speed">
+        <span id="hud-speed">0</span><small>km/h</small>
+      </div>
+      <div id="hud-countdown"></div>
+      <div id="hud-delta"></div>
+      <div id="help" class="panel bottom-left">
+        <b>W/↑</b> accelerate · <b>S/↓</b> brake/reverse · <b>A D/← →</b> steer<br />
+        <b>Enter</b> respawn at checkpoint · <b>R</b> restart · <b>G</b> ghost · <b>H</b> hide help
+      </div>
+    </div>
+
+    <div id="finish-panel" class="modal" hidden>
+      <div class="label">FINISH</div>
+      <div id="finish-time" class="time big"></div>
+      <div id="finish-note"></div>
+      <div id="nickname-row">
+        <label>Nickname <input id="nickname" maxlength="16" autocomplete="off" /></label>
+      </div>
+      <div id="finish-submit" class="sub"></div>
+      <ol id="finish-board" class="board" hidden></ol>
+      <div class="hint">Press <b>R</b> to race again</div>
+    </div>
+
+    <div id="loading" class="modal">Loading…</div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

@@ -1,0 +1,25 @@
+{
+  "name": "rash-race",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Low-poly browser time-trial racing game with deterministic physics and ghost replays.",
+  "type": "module",
+  "workspaces": [
+    "shared",
+    "client",
+    "server"
+  ],
+  "scripts": {
+    "dev": "npm run dev -w client",
+    "dev:server": "npm run dev -w server",
+    "build": "npm run build -w client",
+    "preview": "npm run preview -w client",
+    "typecheck": "npm run typecheck -w shared && npm run typecheck -w client && npm run typecheck -w server",
+    "test": "npm run test -w shared",
+    "start:server": "npm run start -w server",
+    "test:determinism": "npm run test:determinism -w shared"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
